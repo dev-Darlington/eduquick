@@ -22,12 +22,12 @@ const Testimonials = () => {
       img: user_2,
     },
     {
-      name: "Darlington Nwanne",
+      name: "Aria Jamilton",
       location: "Istanbul, Turkey",
       img: user_3,
     },
     {
-      name: "Darlington Nwanne",
+      name: "Bright Ashley",
       location: "Preston, England",
       img: user_4,
     },
@@ -95,6 +95,7 @@ const Testimonials = () => {
         >
           <ul
             className="
+                    mx-auto
                     flex overflow-x-hidden
                     w-[400%] md:w-[200%]
                     transition duration-500
