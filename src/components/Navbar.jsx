@@ -1,5 +1,6 @@
 import { useEffect, useState, useRef } from 'react'
-import logo from '../assets/logo.png'
+// import logo from '../assets/logo.png'
+import logo from '../assets/logo1.png'
 import menu_icon from '../assets/menu-icon.png'
 import { Link, } from 'react-scroll'
 
@@ -26,7 +27,7 @@ const Navbar = () => {
 
   return (
     <nav id='navbar' className={`w-full flex items-center justify-between py-2 px-[2%] ${sticky && 'bg-blue-800'} text-white fixed top-0 left-0 z-10`}>
-        <img src={logo} alt="" className='w-[180px]'/>
+        <img src={logo} alt="" className='w-[120px] ml-4'/>
         <ul ref={ menu } className='flex justify-between text-[1rem] mr-10 gap-10 transition-all duration-600'>
             <li><Link to='Hero' smooth={true} className='cursor-pointer'>Home</Link></li>
             <li><Link to='Programs' smooth={true} offset={-50} className='cursor-pointer'>Program</Link></li>
